@@ -1,0 +1,208 @@
+<nav class="sidebar dark_sidebar">
+  <div class="logo d-flex justify-content-between">
+    <a class="large_logo" routerLink=""
+    ><img src="/assets/img/logo_white.png" alt=""
+    /></a>
+    <a class="small_logo" routerLink=""><img src="/assets/img/diu.ico" alt=""/></a>
+    <div class="sidebar_close_icon d-lg-none">
+      <i class="ti-close"></i>
+    </div>
+  </div>
+  <ul id="sidebar_menu">
+    <li class="">
+      <a routerLink="dashboard" aria-expanded="false" routerLinkActive="active">
+        <div class="nav_icon_small">
+          <img src="/assets/img/menu-icon/dashboard.png" alt="" />
+        </div>
+        <div class="nav_title">
+          <span>Dashboard</span>
+        </div>
+      </a>
+    </li>
+    <li class="">
+      <a routerLink="teacher-look-up" aria-expanded="false" routerLinkActive="active" *ngIf="menuRoleAccess('account-portal-teacher-look-up')">
+        <div class="nav_icon_small">
+          <img src="/assets/img/menu-icon/dashboard.png" alt="" />
+        </div>
+        <div class="nav_title">
+          <span>Teacher Look Up</span>
+        </div>
+      </a>
+    </li>
+    <!--    <li class="">-->
+    <!--      <a routerLink="admission-collection" aria-expanded="false" routerLinkActive="active">-->
+    <!--        <div class="nav_icon_small">-->
+    <!--          <img src="/assets/img/menu-icon/dashboard.png" alt="" />-->
+    <!--        </div>-->
+    <!--        <div class="nav_title">-->
+    <!--          <span>Admission Collection</span>-->
+    <!--        </div>-->
+    <!--      </a>-->
+    <!--    </li>-->
+    <li class="">
+      <a routerLink="student-payment-collection" aria-expanded="false" routerLinkActive="active" *ngIf="menuRoleAccess('account-portal-payment-collection')">
+        <div class="nav_icon_small">
+          <img src="/assets/img/menu-icon/payment.png" alt="" />
+        </div>
+        <div class="nav_title">
+          <span>Payment Collection</span>
+        </div>
+      </a>
+    </li>
+    <!--    <li class="">-->
+    <!--      <a routerLink="ibbl-review" aria-expanded="false" routerLinkActive="active">-->
+    <!--        <div class="nav_icon_small">-->
+    <!--          <img src="/assets/img/menu-icon/dashboard.png" alt="" />-->
+    <!--        </div>-->
+    <!--        <div class="nav_title">-->
+    <!--          <span>IBBL Review</span>-->
+    <!--        </div>-->
+    <!--      </a>-->
+    <!--    </li>-->
+    <!--    <li class="">-->
+    <!--      <a routerLink="online-payment-review" aria-expanded="false" routerLinkActive="active">-->
+    <!--        <div class="nav_icon_small">-->
+    <!--          <img src="/assets/img/menu-icon/dashboard.png" alt="" />-->
+    <!--        </div>-->
+    <!--        <div class="nav_title">-->
+    <!--          <span>Online Payment Review</span>-->
+    <!--        </div>-->
+    <!--      </a>-->
+    <!--    </li>-->
+    <li class="" *ngIf="menuRoleAccess('account-portal-student-look-up')">
+      <a routerLink="student-look-up" aria-expanded="false" routerLinkActive="active">
+        <div class="nav_icon_small">
+          <img src="/assets/img/menu-icon/student_lookup.png" alt="" />
+        </div>
+        <div class="nav_title">
+          <span>Student Look Up</span>
+        </div>
+      </a>
+    </li>
+    <!--    <li class="">-->
+    <!--      <a routerLink="student-auto-payable" aria-expanded="false" routerLinkActive="active">-->
+    <!--        <div class="nav_icon_small">-->
+    <!--          <img src="/assets/img/menu-icon/dashboard.png" alt="" />-->
+    <!--        </div>-->
+    <!--        <div class="nav_title">-->
+    <!--          <span>Student Auto payable</span>-->
+    <!--        </div>-->
+    <!--      </a>-->
+    <!--    </li>-->
+    <li class="" *ngIf="menuRoleAccess('account-portal-payment-collection')">
+      <a routerLink="payment-collection-apply" aria-expanded="false" routerLinkActive="active">
+        <div class="nav_icon_small">
+          <img src="/assets/img/menu-icon/apply.png" alt="" />
+        </div>
+        <div class="nav_title">
+          <span>Collection Apply</span>
+        </div>
+      </a>
+    </li>
+    <li class="" *ngIf="menuRoleAccess('account-portal-payment-collection-committee')">
+      <a routerLink="payment-collection-approval" aria-expanded="false" routerLinkActive="active">
+        <div class="nav_icon_small">
+          <img src="/assets/img/menu-icon/approval.png" alt="" />
+        </div>
+        <div class="nav_title">
+          <span>Collection Approval</span>
+        </div>
+      </a>
+    </li>
+    <li class="" *ngIf="menuRoleAccess('account-portal-batch')">
+      <a routerLink="batch" aria-expanded="false" routerLinkActive="active">
+        <div class="nav_icon_small">
+          <img src="/assets/img/menu-icon/batch.png" alt="" />
+        </div>
+        <div class="nav_title">
+          <span>Batch</span>
+        </div>
+      </a>
+    </li>
+    <li class="" *ngIf="menuRoleAccess('account-portal-payment-scheme')">
+      <a routerLink="payment-scheme-template" aria-expanded="false" routerLinkActive="active">
+        <div class="nav_icon_small">
+          <img src="/assets/img/menu-icon/payment_scheme.png" alt="" />
+        </div>
+        <div class="nav_title">
+          <span>Payment Scheme Template</span>
+        </div>
+      </a>
+    </li>
+
+    <!--    <li class="">-->
+    <!--      <a routerLink="payment-complain" aria-expanded="false" routerLinkActive="active">-->
+    <!--        <div class="nav_icon_small">-->
+    <!--          <img src="/assets/img/menu-icon/dashboard.png" alt="" />-->
+    <!--        </div>-->
+    <!--        <div class="nav_title">-->
+    <!--          <span>Payment Complain</span>-->
+    <!--        </div>-->
+    <!--      </a>-->
+    <!--    </li>-->
+    <!--    <li class="">-->
+    <!--      <a routerLink="student-scheme-setup" aria-expanded="false" routerLinkActive="active">-->
+    <!--        <div class="nav_icon_small">-->
+    <!--          <img src="/assets/img/menu-icon/dashboard.png" alt="" />-->
+    <!--        </div>-->
+    <!--        <div class="nav_title">-->
+    <!--          <span>Student Scheme Setup</span>-->
+    <!--        </div>-->
+    <!--      </a>-->
+    <!--    </li>-->
+    <li class="">
+      <a class="has-arrow" href="#" aria-expanded="false" *ngIf="menuRoleAccess('account-portal-payment-collection') || menuRoleAccess('account-portal-payment-collection-committee')" (click)="toggleAdmissionReport($event)">
+        <div class="nav_icon_small">
+          <img src="/assets/img/menu-icon/report_i.png" alt="" />
+        </div>
+        <div class="nav_title">
+          <span>Collection Report </span>
+        </div>
+      </a>
+      <ul *ngIf="isAdmissionReportExpanded">
+        <li><a routerLink="daily-collection" routerLinkActive="active" *ngIf="menuRoleAccess('account-portal-payment-collection') || menuRoleAccess('account-portal-payment-collection-committee')">Daily Collection</a></li>
+        <!--        <li><a routerLink="monthly-collection" routerLinkActive="active">Monthly Collection</a></li>-->
+        <!--        <li><a routerLink="collection-point-wise" routerLinkActive="active">Collection Point</a></li>-->
+        <!--        <li><a routerLink="user-wise" routerLinkActive="active">User wise</a></li>-->
+        <li><a routerLink="collection-summary" routerLinkActive="active" *ngIf="menuRoleAccess('account-portal-payment-collection') || menuRoleAccess('account-portal-payment-collection-committee')">Collection Summary</a></li>
+        <li><a routerLink="daily-collection-approval" routerLinkActive="active" *ngIf="menuRoleAccess('account-portal-payment-collection-committee')">Daily Collection (Approval)</a></li>
+        <li><a routerLink="collection-summary-approval" routerLinkActive="active" *ngIf="menuRoleAccess('account-portal-payment-collection-committee')">Collection Summary (Approval)</a></li>
+
+
+        <!--        <li><a routerLink="collection-due" routerLinkActive="active">Collection DUE</a></li>-->
+        <!--        <li><a routerLink="registration-summary" routerLinkActive="active">Registration Summary</a></li>-->
+        <!--        <li><a routerLink="admission-summary" routerLinkActive="active">Admission Summary</a></li>-->
+        <!--        <li><a routerLink="student-payment-summary" routerLinkActive="active">Student Payment Summary</a></li>-->
+        <!--        <li><a routerLink="student-clearance-summary" routerLinkActive="active">Student Clearance Summary</a></li>-->
+      </ul>
+    </li>
+
+    <li class="" >
+      <a class="has-arrow" href="#" aria-expanded="false" *ngIf="menuRoleAccess('account-portal-admin')" (click)="toggleAdmissionSetup($event)">
+        <div class="nav_icon_small">
+          <img src="/assets/img/menu-icon/configuration.png" alt="" />
+        </div>
+        <div class="nav_title">
+          <span>Configuration </span>
+        </div>
+      </a>
+      <ul *ngIf="isAdmissionSetupExpanded">
+        <li><a routerLink="payment-head" routerLinkActive="active">Payment Head</a></li>
+        <li><a routerLink="payment-head-category" routerLinkActive="active">Payment Head Category</a></li>
+        <li><a routerLink="course-payment-type" routerLinkActive="active">Course Payment Type</a></li>
+        <li><a routerLink="payment-type" routerLinkActive="active">Payment Type</a></li>
+        <li><a routerLink="collection-type" routerLinkActive="active">Collection Type</a></li>
+        <li><a routerLink="collection-point" routerLinkActive="active">Collection Point</a></li>
+        <li><a routerLink="collection-user" routerLinkActive="active">Collection User</a></li>
+        <li><a routerLink="transaction-type" routerLinkActive="active">Transaction Type</a></li>
+        <li><a routerLink="payment-clearance-type" routerLinkActive="active">Payment Clearance Type</a></li>
+        <li><a routerLink="payment-clearance-percentage" routerLinkActive="active">Payment Clearance Percentage</a></li>
+        <li><a routerLink="payment-complain-type" routerLinkActive="active">Payment Complain Type</a></li>
+        <li><a routerLink="receivable-configuration" routerLinkActive="active">Receivable Configuration</a></li>
+        <li><a routerLink="payment-collection-approval-committee" routerLinkActive="active">Collection Approval Committee</a></li>
+        <li><a routerLink="payment-collection-approval" routerLinkActive="active">Payment Collection Approval</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+
